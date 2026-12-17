@@ -64,7 +64,7 @@ irm https://github.com/RAZ-AR/hai-next-releases/releases/latest/download/install
 
 ## What's new
 
-See the [latest release notes](https://github.com/RAZ-AR/hai-next-releases/releases/latest) for changes, fixes, and installation details.
+See the [changelog](CHANGELOG.md) for a version-by-version history, or open the [latest release notes](https://github.com/RAZ-AR/hai-next-releases/releases/latest) for downloads and installation details.
 
 ## Updates
 
